@@ -1,0 +1,82 @@
+2025-04-19 19:15:11,118 - INFO - Loading and preprocessing data...
+2025-04-19 19:16:14,507 - INFO - Detected encoding: MacRoman
+2025-04-19 19:16:14,982 - INFO - Dataset columns: ['essay_id', 'essay_set', 'essay', 'rater1_domain1', 'rater2_domain1', 'rater3_domain1', 'domain1_score', 'rater1_domain2', 'rater2_domain2', 'domain2_score', 'rater1_trait1', 'rater1_trait2', 'rater1_trait3', 'rater1_trait4', 'rater1_trait5', 'rater1_trait6', 'rater2_trait1', 'rater2_trait2', 'rater2_trait3', 'rater2_trait4', 'rater2_trait5', 'rater2_trait6', 'rater3_trait1', 'rater3_trait2', 'rater3_trait3', 'rater3_trait4', 'rater3_trait5', 'rater3_trait6']
+2025-04-19 19:16:14,994 - INFO - Successfully extracted essay and score columns
+2025-04-19 19:16:15,000 - INFO - Processing essays...
+2025-04-19 19:17:56,731 - INFO - 
+Dataset Statistics:
+2025-04-19 19:17:56,732 - INFO - Total samples: 12976
+2025-04-19 19:17:56,732 - INFO - Training samples: 10380 (80.0%)
+2025-04-19 19:17:56,733 - INFO - Validation samples: 2596 (20.0%)
+2025-04-19 19:17:56,733 - INFO - Batch size: 8
+2025-04-19 19:17:56,733 - INFO - Number of batches per epoch: 1298
+2025-04-19 19:17:56,733 - INFO - Estimated samples per epoch: 10384
+2025-04-19 19:54:49,512 - INFO - Loading and preprocessing data...
+2025-04-19 19:55:58,829 - INFO - Detected encoding: MacRoman
+2025-04-19 19:55:59,321 - INFO - Dataset columns: ['essay_id', 'essay_set', 'essay', 'rater1_domain1', 'rater2_domain1', 'rater3_domain1', 'domain1_score', 'rater1_domain2', 'rater2_domain2', 'domain2_score', 'rater1_trait1', 'rater1_trait2', 'rater1_trait3', 'rater1_trait4', 'rater1_trait5', 'rater1_trait6', 'rater2_trait1', 'rater2_trait2', 'rater2_trait3', 'rater2_trait4', 'rater2_trait5', 'rater2_trait6', 'rater3_trait1', 'rater3_trait2', 'rater3_trait3', 'rater3_trait4', 'rater3_trait5', 'rater3_trait6']
+2025-04-19 19:55:59,330 - INFO - Successfully extracted essay and score columns
+2025-04-19 19:55:59,340 - INFO - Using subset of 1000 samples for faster training
+2025-04-19 19:55:59,343 - INFO - Processing essays...
+2025-04-19 19:56:57,197 - INFO - Loading and preprocessing data...
+2025-04-19 19:58:07,456 - INFO - Detected encoding: MacRoman
+2025-04-19 19:58:07,900 - INFO - Dataset columns: ['essay_id', 'essay_set', 'essay', 'rater1_domain1', 'rater2_domain1', 'rater3_domain1', 'domain1_score', 'rater1_domain2', 'rater2_domain2', 'domain2_score', 'rater1_trait1', 'rater1_trait2', 'rater1_trait3', 'rater1_trait4', 'rater1_trait5', 'rater1_trait6', 'rater2_trait1', 'rater2_trait2', 'rater2_trait3', 'rater2_trait4', 'rater2_trait5', 'rater2_trait6', 'rater3_trait1', 'rater3_trait2', 'rater3_trait3', 'rater3_trait4', 'rater3_trait5', 'rater3_trait6']
+2025-04-19 19:58:07,904 - INFO - Successfully extracted essay and score columns
+2025-04-19 19:58:07,908 - INFO - Using subset of 1000 samples for faster training
+2025-04-19 19:58:07,910 - INFO - Processing essays...
+2025-04-19 19:58:30,985 - INFO - Using model: prajjwal1/bert-tiny
+2025-04-19 19:58:30,986 - INFO - Max sequence length: 128
+2025-04-19 19:58:30,986 - INFO - Using device: cpu
+2025-04-19 19:58:30,988 - INFO - 
+Dataset Statistics:
+2025-04-19 19:58:30,988 - INFO - Total samples: 1000
+2025-04-19 19:58:30,989 - INFO - Training samples: 800 (80.0%)
+2025-04-19 19:58:30,989 - INFO - Validation samples: 200 (20.0%)
+2025-04-19 19:58:30,989 - INFO - Batch size: 64
+2025-04-19 19:58:30,990 - INFO - Gradient accumulation steps: 2
+2025-04-19 19:58:30,990 - INFO - Effective batch size: 128
+2025-04-19 20:01:00,657 - INFO - Loading and preprocessing data...
+2025-04-19 20:02:11,428 - INFO - Detected encoding: MacRoman
+2025-04-19 20:02:11,887 - INFO - Dataset columns: ['essay_id', 'essay_set', 'essay', 'rater1_domain1', 'rater2_domain1', 'rater3_domain1', 'domain1_score', 'rater1_domain2', 'rater2_domain2', 'domain2_score', 'rater1_trait1', 'rater1_trait2', 'rater1_trait3', 'rater1_trait4', 'rater1_trait5', 'rater1_trait6', 'rater2_trait1', 'rater2_trait2', 'rater2_trait3', 'rater2_trait4', 'rater2_trait5', 'rater2_trait6', 'rater3_trait1', 'rater3_trait2', 'rater3_trait3', 'rater3_trait4', 'rater3_trait5', 'rater3_trait6']
+2025-04-19 20:02:11,892 - INFO - Successfully extracted essay and score columns
+2025-04-19 20:02:11,897 - INFO - Using subset of 1000 samples for faster training
+2025-04-19 20:02:11,899 - INFO - Processing essays...
+2025-04-19 20:02:28,454 - INFO - Using model: prajjwal1/bert-tiny
+2025-04-19 20:02:28,454 - INFO - Max sequence length: 128
+2025-04-19 20:02:28,455 - INFO - Using device: cpu
+2025-04-19 20:02:28,457 - INFO - 
+Dataset Statistics:
+2025-04-19 20:02:28,457 - INFO - Total samples: 1000
+2025-04-19 20:02:28,457 - INFO - Training samples: 800 (80.0%)
+2025-04-19 20:02:28,458 - INFO - Validation samples: 200 (20.0%)
+2025-04-19 20:02:28,458 - INFO - Batch size: 32
+2025-04-19 20:02:28,458 - INFO - Gradient accumulation steps: 2
+2025-04-19 20:02:28,459 - INFO - Effective batch size: 64
+2025-04-19 20:04:20,804 - INFO - Loading and preprocessing data...
+2025-04-19 20:05:30,644 - INFO - Detected encoding: MacRoman
+2025-04-19 20:05:31,113 - INFO - Dataset columns: ['essay_id', 'essay_set', 'essay', 'rater1_domain1', 'rater2_domain1', 'rater3_domain1', 'domain1_score', 'rater1_domain2', 'rater2_domain2', 'domain2_score', 'rater1_trait1', 'rater1_trait2', 'rater1_trait3', 'rater1_trait4', 'rater1_trait5', 'rater1_trait6', 'rater2_trait1', 'rater2_trait2', 'rater2_trait3', 'rater2_trait4', 'rater2_trait5', 'rater2_trait6', 'rater3_trait1', 'rater3_trait2', 'rater3_trait3', 'rater3_trait4', 'rater3_trait5', 'rater3_trait6']
+2025-04-19 20:05:31,119 - INFO - Successfully extracted essay and score columns
+2025-04-19 20:05:31,124 - INFO - Using subset of 1000 samples for faster training
+2025-04-19 20:05:31,127 - INFO - Processing essays...
+2025-04-19 20:05:47,227 - INFO - Using model: prajjwal1/bert-tiny
+2025-04-19 20:05:47,227 - INFO - Max sequence length: 128
+2025-04-19 20:05:47,227 - INFO - Using device: cpu
+2025-04-19 20:05:47,230 - INFO - 
+Dataset Statistics:
+2025-04-19 20:05:47,230 - INFO - Total samples: 1000
+2025-04-19 20:05:47,231 - INFO - Training samples: 800 (80.0%)
+2025-04-19 20:05:47,231 - INFO - Validation samples: 200 (20.0%)
+2025-04-19 20:05:47,231 - INFO - Batch size: 32
+2025-04-19 20:05:47,232 - INFO - Gradient accumulation steps: 2
+2025-04-19 20:05:47,232 - INFO - Effective batch size: 64
+2025-04-19 20:06:26,831 - INFO - 
+Epoch 1/1 Summary:
+2025-04-19 20:06:26,832 - INFO - Training Loss: 88.0838
+2025-04-19 20:06:26,832 - INFO - Validation Loss: 98.1097
+2025-04-19 20:06:26,832 - INFO - Time Elapsed: 0.7 minutes
+2025-04-19 20:06:26,876 - INFO - Saved new best model
+2025-04-19 20:06:26,914 - INFO - Model saved to final_model.pth
+2025-04-19 20:06:26,914 - INFO - 
+Training completed in 0.7 minutes
+2025-04-19 20:06:26,915 - INFO - Final Training Loss: 88.0838
+2025-04-19 20:06:26,916 - INFO - Final Validation Loss: 98.1097
+2025-04-19 20:06:26,916 - INFO - Model saved as 'final_model.pth'
